@@ -1,7 +1,8 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-###Name:Hasini P
-   Ref.NO:26018235
-   Date:6/10/2026
+
+## Name:Hasini P
+## Ref.NO:26018235
+## Date:6/10/2026
    
 ## AIM
 
